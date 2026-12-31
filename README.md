@@ -3,6 +3,8 @@
 A six-string guitar in your browser. Strum it by touch, mouse or keyboard, or turn on your
 webcam and play it in the air.
 
+**[Play it now](https://donempudi-prudhvi.github.io/air-guitar/)** on a phone or computer, with nothing to install.
+
 ![The guitar with a G chord selected](screenshot.png)
 
 There are no recordings of a guitar in here. Every note is calculated from random noise with
